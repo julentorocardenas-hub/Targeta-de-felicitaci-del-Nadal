@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 340" role="img" aria-labelledby="title desc">
+  <title id="title">Arbre de Nadal i regal</title>
+  <desc id="desc">Un avet verd decorat amb boles daurades, una estrella i un regal vermell.</desc>
+  <defs>
+    <linearGradient id="tree" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#4c9a70" />
+      <stop offset="1" stop-color="#176345" />
+    </linearGradient>
+    <linearGradient id="gift" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#e56b58" />
+      <stop offset="1" stop-color="#ae3540" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="207" cy="315" rx="154" ry="15" fill="#071b17" opacity=".28" />
+  <path d="m208 24 13 27 30 4-22 20 6 30-27-15-27 15 6-30-22-20 30-4z" fill="#f5d276" stroke="#fff0bf" stroke-width="3" stroke-linejoin="round" />
+  <path d="m207 61-61 83h38l-62 78h49l-69 82h211l-68-82h49l-62-78h38z" fill="url(#tree)" stroke="#b3d5a5" stroke-opacity=".32" stroke-width="3" stroke-linejoin="round" />
+  <path d="M195 274h25v37h-25z" fill="#895b3e" />
+  <path d="M137 153c35 24 78 30 137 8M116 222c48 29 104 35 186 7" fill="none" stroke="#edcf91" stroke-width="5" stroke-linecap="round" opacity=".85" />
+  <g stroke="#fff3d4" stroke-width="2">
+    <circle cx="187" cy="132" r="9" fill="#e77e64" />
+    <circle cx="238" cy="154" r="8" fill="#f2cf70" />
+    <circle cx="154" cy="185" r="8" fill="#f2cf70" />
+    <circle cx="218" cy="202" r="10" fill="#e77e64" />
+    <circle cx="270" cy="219" r="8" fill="#f2cf70" />
+    <circle cx="171" cy="250" r="9" fill="#e77e64" />
+    <circle cx="240" cy="265" r="9" fill="#f2cf70" />
+  </g>
+  <g transform="translate(280 225)">
+    <path d="M0 25h84v63H0z" fill="url(#gift)" stroke="#ffd6a2" stroke-width="3" />
+    <path d="M35 25h14v63H35zM0 47h84v12H0z" fill="#f3d178" />
+    <path d="M42 25c-32 0-35-29-17-28 11 1 17 15 17 28Zm0 0c0-25 23-33 27-19 3 10-12 18-27 19Z" fill="#f3d178" stroke="#fff0bf" stroke-width="2" />
+  </g>
+  <g fill="#fff8e9" opacity=".8">
+    <circle cx="77" cy="108" r="3"/><circle cx="321" cy="107" r="4"/><circle cx="91" cy="267" r="3"/><circle cx="352" cy="175" r="3"/>
+  </g>
+</svg>
